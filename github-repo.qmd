@@ -285,6 +285,10 @@ git push
 
 Next, we need to tell the PL web interface to _sync_ the course so that it sees the changes we just pushed. Click the "Sync" tab on the left side, and then the blue "Pull from remote git repository" button. When the process completes successfully, your course has been updated! You can verify this by looking at the changed items (e.g., questions, assessments) in the web interface.
 
+::: {.callout-warning}
+If AI (or you) created or changed an assessment in the repo, it may also have changed that assessment's access settings, without you ever seeing the "Access" tab. Before students use the assessment, open its "Access" tab in the web interface and check it against [Configuring Student Access](web-interface.qmd#configuring-student-access). This is especially important for an exam in the ETF: the "Date Control" checkbox must be ***unchecked*** and the "PrairieTest" checkbox must be ***checked***.
+:::
+
 ### If You Edit Via the Web Interface
 
 ```{mermaid}
