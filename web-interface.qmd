@@ -87,11 +87,41 @@ Go back to the Questions page and make a few more questions, so that you have a 
 
 ### Configuring Student Access
 
-Next, we need to configure when and how students access the assessment. The steps for this depend on whether the assessment is an exam to be taken in the ETF, or any task for outside of the ETF (homework, take-home exam, etc.).
+Next, we need to configure when and how students access the assessment. To open the Access settings:
 
-For exams to be taken in the ETF, you will need to follow [ETF](https://etf.engin.umich.edu/) procedures. This page will be updated with a more direct link soon, once it's ready. <!-- TO DO update with link -->
+1. Click "Assessments" in the left sidebar, then click your assessment.
+2. Click the "Access" tab.
+3. To the right of the word "Defaults", click the "Edit" button.
+4. Make the settings described in the subsections below, then click "Save".
 
-For other kinds of assessments, click on the "Access" tab of the assessment. Feel free to explore the options available, and also note the [full PrairieLearn documentation](https://docs.prairielearn.com/assessment/accessControl/) on access settings.
+#### Exams to be Taken in the ETF
+
+You will need to follow [ETF procedures](https://docs.google.com/document/d/1TH93hYi3zMOjIFdsNxwU0ZIeQ45wne0AATPYmkfx0Zk/edit?tab=t.jb7owxxeqbet#bookmark=id.vqh7g9jksv9a). Please see that document and follow the steps precisely so that your exam is properly configured. (The document also covers practical steps beyond configuring the assessment; please follow those too.)
+
+::: {.callout-warning}
+For an exam in the ETF, the "Date Control" checkbox must be ***unchecked*** and the "PrairieTest" checkbox must be ***checked***, as in the screenshot below.
+
+![](images/no_access_control.png){fig-align="center" fig-alt="The \"Access\" tab of an assessment, showing the \"Defaults\" section with the \"Date Control\" checkbox unchecked and the \"PrairieTest\" checkbox checked."}
+
+If "Date Control" is checked, students will be able to access the exam outside of the ETF!
+:::
+
+Also note the further configuration details in the [What Students Can See](#can-see) subsection below.
+
+#### Assessments **Not** to be Taken in the ETF
+
+For other kinds of assessments (e.g., homework assignments, take-home exams) you may want students to access the assessment on their own, outside of the ETF. In that case, your preparations do not involve the ETF at all. In the Access settings:
+
+- Check the "Date Control" checkbox, and set the start and end dates/times for when students can access the assessment.
+- Make sure the "PrairieTest" checkbox is ***unchecked***.
+
+#### What Students Can See (All Assessments) {#can-see}
+
+For every type of assessment (both in the ETF and not), there are also **very important settings** you should decide on that determine what students will be able to see before and after the assessment. For example, you'll need to decide if/when students will be able to see the questions _after_ taking the assessment.
+
+You can find these settings in the "Before Release" and "After Completion" sections, further down in the Access settings. For an ETF exam only, there is also an "After Completion" section under the "PrairieTest" checkbox.
+
+We strongly recommend you explore the [full PrairieLearn documentation](https://docs.prairielearn.com/assessment/accessControl/) on Access settings, so that your assessments are configured exactly as you wish.
 
 ### Exploring the Assessment
 
