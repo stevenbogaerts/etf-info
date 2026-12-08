@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Steven Bogaerts">
-<meta name="dcterms.date" content="2026-10-28">
+<meta name="dcterms.date" content="2026-12-08">
 
 <title>Making Content via the Repository Interface – Quick-Start Guide to PrairieLearn</title>
 <style>
@@ -253,7 +253,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">October 28, 2026</p>
+      <p class="date">December 8, 2026</p>
     </div>
   </div>
   
@@ -671,6 +671,19 @@ Note
 <span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> commit <span class="at">-m</span> <span class="st">"Describe your changes here"</span></span>
 <span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> push</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Next, we need to tell the PL web interface to <em>sync</em> the course so that it sees the changes we just pushed. Click the “Sync” tab on the left side, and then the blue “Pull from remote git repository” button. When the process completes successfully, your course has been updated! You can verify this by looking at the changed items (e.g., questions, assessments) in the web interface.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Warning
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>If AI (or you) created or changed an assessment in the repo, it may also have changed that assessment’s access settings, without you ever seeing the “Access” tab. Before students use the assessment, open its “Access” tab in the web interface and check it against <a href="./web-interface.html#configuring-student-access">Configuring Student Access</a>. This is especially important for an exam in the ETF: the “Date Control” checkbox must be <strong><em>unchecked</em></strong> and the “PrairieTest” checkbox must be <strong><em>checked</em></strong>.</p>
+</div>
+</div>
 </section>
 <section id="if-you-edit-via-the-web-interface" class="level3">
 <h3 class="anchored" data-anchor-id="if-you-edit-via-the-web-interface">If You Edit Via the Web Interface</h3>
