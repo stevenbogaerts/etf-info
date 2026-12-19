@@ -92,7 +92,7 @@ Next, we need to configure when and how students access the assessment. To open 
 1. Click "Assessments" in the left sidebar, then click your assessment.
 2. Click the "Access" tab.
 3. To the right of the word "Defaults", click the "Edit" button.
-4. Make the settings described in the subsections below, then click "Save".
+4. Make the settings described in the subsections below, depending on whether you want the assessment to be taken in the ETF or not. When you're done, click "Save".
 
 #### Exams to be Taken in the ETF
 
@@ -117,7 +117,7 @@ For other kinds of assessments (e.g., homework assignments, take-home exams) you
 
 #### What Students Can See (All Assessments) {#can-see}
 
-For every type of assessment (both in the ETF and not), there are also **very important settings** you should decide on that determine what students will be able to see before and after the assessment. For example, you'll need to decide if/when students will be able to see the questions _after_ taking the assessment.
+For every type of assessment (both in the ETF and not), there are also **very important settings** you should decide on that determine what students will be able to see. Specifically, you can configure if/when scores and questions are visible to students, both (1) after they take the assessment and (2) after the assessment is closed to all students. You may have strong feelings about how you want this to work, so consider the settings carefully.
 
 You can find these settings in the "Before Release" and "After Completion" sections, further down in the Access settings. For an ETF exam only, there is also an "After Completion" section under the "PrairieTest" checkbox.
 
