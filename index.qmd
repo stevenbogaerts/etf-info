@@ -14,6 +14,7 @@ The site is organized as follows:
 - [**Making Content via the Repository Interface**](github-repo.qmd) — Work with your course's underlying files directly, including with AI assistance.
 - [**Tips for Working with AI**](ai-tips.qmd) — Give the AI your course materials, and stay in control of what it does.
 - [**Preparing Your Students**](student-prep.qmd) — Make sure nothing about PrairieLearn surprises your students on exam day.
+- [**Setting Your Course Policies**](course-policies.qmd) — Adapt sample policies on scheduling, missed exams, and more for exams in the ETF.
 - [**Additional Resources**](additional-resources.qmd) — Official documentation and student-facing tutorials.
 
 I recommend working through these pages in order, using the navigation in the left sidebar or the navigation links at the bottom of each page.

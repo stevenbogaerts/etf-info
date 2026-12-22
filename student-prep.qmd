@@ -44,4 +44,6 @@ You don't have to write everything from scratch. The [Additional Resources](addi
 
 ## Next Steps
 
+If you're giving exams in the ETF, continue on to [**Setting Your Course Policies**](course-policies.qmd) for sample policies to share with your students.
+
 If you have questions or run into trouble, I'm happy to help. Reach out anytime at [etf-advisor@umich.edu](mailto:etf-advisor@umich.edu).
