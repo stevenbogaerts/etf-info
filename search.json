@@ -150,16 +150,6 @@
     ]
   },
   {
-    "objectID": "additional-resources.html",
-    "href": "additional-resources.html",
-    "title": "Additional Resources",
-    "section": "",
-    "text": "You may find the following resources useful:\n\nOfficial PrairieLearn Documentation\n\nGetting Started - a more detailed walkthrough of the ideas covered in this guide.\nCase Studies - links to research papers on various topics related to pedagogical best practices with PrairieLearn\n\nYou are welcome to use / copy / adapt the following student-facing resources for your own courses:\n\nEECS 183 PrairieLearn Tutorial\nEECS 183 PrairieTest Tutorial\nEECS 183 Exam Details\n\nSeveral question types are illustrated in the assessments of this demo course.\nFor further examples of question generation, you may find useful this Engineering Education Innovation day presentation by Laura Alford and Steven Bogaerts. It includes illustration of question generation through both the web interface and the repository interface. You can also find a video recording of the presentation.\n\nContact info:\n\netf-advisor@umich.edu - for questions on PrairieLearn\netf-support@umich.edu - for questions on PrairieTest and the ETF",
-    "crumbs": [
-      "Additional Resources"
-    ]
-  },
-  {
     "objectID": "ai-tips.html",
     "href": "ai-tips.html",
     "title": "Tips for Working with AI",
@@ -210,6 +200,156 @@
     ]
   },
   {
+    "objectID": "additional-resources.html",
+    "href": "additional-resources.html",
+    "title": "Additional Resources",
+    "section": "",
+    "text": "You may find the following resources useful:\n\nOfficial PrairieLearn Documentation\n\nGetting Started - a more detailed walkthrough of the ideas covered in this guide.\nCase Studies - links to research papers on various topics related to pedagogical best practices with PrairieLearn\n\nYou are welcome to use / copy / adapt the following student-facing resources for your own courses:\n\nEECS 183 PrairieLearn Tutorial\nEECS 183 PrairieTest Tutorial\nEECS 183 Exam Details\n\nSeveral question types are illustrated in the assessments of this demo course.\nFor further examples of question generation, you may find useful this Engineering Education Innovation day presentation by Laura Alford and Steven Bogaerts. It includes illustration of question generation through both the web interface and the repository interface. You can also find a video recording of the presentation.\n\nContact info:\n\netf-advisor@umich.edu - for questions on PrairieLearn\netf-support@umich.edu - for questions on PrairieTest and the ETF",
+    "crumbs": [
+      "Additional Resources"
+    ]
+  },
+  {
+    "objectID": "course-policies.html",
+    "href": "course-policies.html",
+    "title": "Setting Your Course Policies",
+    "section": "",
+    "text": "Giving an exam in the ETF raises some policy questions that don’t come up when everyone takes a paper exam in the same room at the same time. What happens if a student misses their appointment? What if they think a question has a mistake? It’s much easier to decide these things, and tell students in writing, before the first exam.\nThis page offers sample policies, adapted from the ones I use in EECS 183, along with some variations to consider. There’s no single right answer for most of these.",
+    "crumbs": [
+      "Setting Your Course Policies"
+    ]
+  },
+  {
+    "objectID": "course-policies.html#how-to-use-this-page",
+    "href": "course-policies.html#how-to-use-this-page",
+    "title": "Setting Your Course Policies",
+    "section": "How to Use This Page",
+    "text": "How to Use This Page\n\nEach Sample policy box is written to your students. To copy one, move your mouse over the box and click the “Copy” button in its top-right corner. Then paste it into your syllabus, Canvas site, or course website.\nReplace anything in [bold brackets] with your own details.\nBelow each box, Variations to consider lists other ways to handle the same issue.\n\n\n\n\n\n\n\nImportant\n\n\n\nAnything marked (ETF policy) is a rule set by the ETF, not by you or me. I’ve made every effort to keep these up to date, but to be certain, check the ETF website before you use them in your own course. If you find any discrepancies, please let me know at etf-advisor@umich.edu. Some ETF links are below:\n\nETF documentation for students\nETF reservations page\nETF accommodations page\n\nIf an ETF policy is unclear, please contact etf-support@umich.edu.",
+    "crumbs": [
+      "Setting Your Course Policies"
+    ]
+  },
+  {
+    "objectID": "course-policies.html#decisions-to-make",
+    "href": "course-policies.html#decisions-to-make",
+    "title": "Setting Your Course Policies",
+    "section": "Decisions to Make",
+    "text": "Decisions to Make\nThese are the main decisions to make:\n\n\n\nDecision\nWhat the sample policy does\n\n\n\n\nHow many days is the exam open?\nFive days, with the last day meant as a safety net\n\n\nWhen must students report a conflict with the whole window?\nBy the day signup starts\n\n\nWhat if a student misses their appointment?\nNo penalty if they can rebook within the window; otherwise, a 50% penalty the first time and a 0 after that\n\n\nWhat counts as a serious event?\nMedical, police, or family emergencies, usually with documentation\n\n\nWill you answer questions during the exam?\nNo; students report the problem and keep going\n\n\nMay students discuss the exam while it’s still open?\nNo\n\n\nWill you cancel anything to make time for the exam?\nOne class activity per exam\n\n\nIs there a minimum exam average?\nYes, 50% to earn above a C-",
+    "crumbs": [
+      "Setting Your Course Policies"
+    ]
+  },
+  {
+    "objectID": "course-policies.html#window",
+    "href": "course-policies.html#window",
+    "title": "Setting Your Course Policies",
+    "section": "General Exam Information",
+    "text": "General Exam Information\n\n\n\n\n\n\nNoteSample policy: General information\n\n\n\nAll exams this semester will be taken at the Engineering Testing Facility (ETF). Instead of everyone taking the exam at the same time, each exam will be offered over a [five-day] window. You will sign up ahead of time for a specific 1-hour appointment, which gives you 50 minutes of actual test-taking time.\nPlease read all of the ETF documentation for students before each exam. You are responsible for knowing the current rules, including what items are and are not allowed and the bathroom policy. If anything on this page differs from the ETF website, the ETF website is correct. The policies of the ETF are the policies of this course, and academic integrity infractions related to the ETF are infractions in this course.\n\n\nVariations to consider:\n\nLength of the exam window: A longer window gives students more flexibility and more room to recover from a missed appointment. A shorter window leaves less time for exam content to leak out, and lets you release results sooner. The dates and number of seats available also depend on the ETF, so work this out with them early.\nA “safety net” day: I use a five-day window but tell students to plan as if it were four. The last day is supposed to be for those who missed an earlier appointment, though some students ignore this advice at their own risk.",
+    "crumbs": [
+      "Setting Your Course Policies"
+    ]
+  },
+  {
+    "objectID": "course-policies.html#accommodations",
+    "href": "course-policies.html#accommodations",
+    "title": "Setting Your Course Policies",
+    "section": "Accommodations",
+    "text": "Accommodations\n\n\n\n\n\n\nNoteSample policy: Accommodations\n\n\n\nThe ETF supports most common accommodations approved by Student Accessibility and Accommodation Services (SAAS). See the accommodations section of the ETF website for details.\nAt least two weeks before each exam, check on the PrairieTest site that any accommodations you expect are in place. If you have any concerns, contact the ETF at etf-support@umich.edu. You are also welcome to contact us at [your course contact method].\n\n\nVariations to consider:\n\nWho students contact first: The sample sends students to the ETF first, since the ETF has a record of accommodations approved by SAAS (ETF policy).\nAccommodations the ETF can’t support: Decide how you’ll handle these, and ask students to raise them early. In practice I have not yet encountered any accommodations that the ETF can’t support.",
+    "crumbs": [
+      "Setting Your Course Policies"
+    ]
+  },
+  {
+    "objectID": "course-policies.html#conflicts",
+    "href": "course-policies.html#conflicts",
+    "title": "Setting Your Course Policies",
+    "section": "Scheduling an Appointment",
+    "text": "Scheduling an Appointment\n\n\n\n\n\n\nNoteSample policy: Scheduling\n\n\n\nSignup for each exam opens about [two weeks] before the exam window begins. See [your course schedule] for the exact dates. You must reserve your appointment on PrairieTest at least 30 minutes before it starts (ETF policy).\nSince each exam is offered over a range of dates, we expect that nearly every student will be able to find a time that works. If you know that you cannot take the exam at any time in the window, you must request an alternative by [the day signup opens] via [your course contact method]. The earlier the request, the better. [Approval is not guaranteed, and we will need documentation of your need to consider your request.]\nSchedule your appointment early in the window. If you miss an early appointment, you can probably find another. If you miss a late one, there may be no open spots left. Please treat the last day as a backup only.\nChanging your appointment: You can change your appointment yourself online until 30 minutes before it starts (ETF policy). See the ETF reservations page for details. After that, either attend the appointment (recommended), or it will count as a missed appointment.\n\n\nVariations to consider:\n\nWhen signup opens: The ETF seems to prefer that signup opens about two weeks before the exam window begins. If you have other needs, please work with them directly.\nDeadline for reporting conflicts: You could instead set a deadline early in the semester for conflicts students already know about, such as religious observances, athletics, or conference travel.\nDocumentation: You might require it, request it only in some cases, or simply take students at their word.",
+    "crumbs": [
+      "Setting Your Course Policies"
+    ]
+  },
+  {
+    "objectID": "course-policies.html#arriving-for-the-exam",
+    "href": "course-policies.html#arriving-for-the-exam",
+    "title": "Setting Your Course Policies",
+    "section": "Arriving for the Exam",
+    "text": "Arriving for the Exam\n\n\n\n\n\n\nNoteSample policy: Exam day\n\n\n\n\nBring your MCard. Without your physical MCard, the ETF will not allow you to take the exam (ETF policy), and it will count as a missed appointment.\nArrive on time. If you are up to 10 minutes late, you may still take the exam, but your ending time will not change (ETF policy). If you are more than 10 minutes late, the ETF will not allow you to take the exam (ETF policy), and it will count as a missed appointment.\n\n\n\nThese are mostly ETF rules, so there isn’t much to vary. What you can decide is what happens next, as described in the following section.",
+    "crumbs": [
+      "Setting Your Course Policies"
+    ]
+  },
+  {
+    "objectID": "course-policies.html#missed",
+    "href": "course-policies.html#missed",
+    "title": "Setting Your Course Policies",
+    "section": "Missed Appointments",
+    "text": "Missed Appointments\nThis is probably the most important policy to decide ahead of time. In a large class, you should expect that some students will oversleep, forget, or arrive too late.\n\n\n\n\n\n\nNoteSample policy: Missed appointments\n\n\n\nIf you miss your exam appointment, act quickly:\nFirst, get your old reservation deleted. PrairieTest will not let you delete a missed reservation yourself (ETF policy). If there are still open spots in the exam window, go to the ETF in person with your physical MCard and ask a facilitator to delete it (ETF policy). You don’t need to give a reason. The ETF doors are open only from 10 minutes before to 10 minutes after each hour (ETF policy), so plan your visit for one of those times.\nSecond, make a new reservation, if possible. Is there an open spot later in the exam window?\n\nYes: Reserve it in PrairieTest, at least 30 minutes before it starts (ETF policy). There is no penalty, and no need to contact us.\nNo, and I missed my appointment because of a serious event: This includes a medical emergency, a police matter, or a family emergency such as a death or sudden serious illness in your immediate family. Contact us immediately via [your course contact method] and briefly describe what happened. We will ask for documentation for medical or police matters, and may ask for it in other cases. If your request is approved, we will work with the ETF to arrange an appointment outside of the standard exam window.\nNo, and I missed my appointment for any other reason (e.g., oversleeping, forgetting, a schedule conflict, a late bus, a forgotten MCard, arriving too late):\n\nThe first time this happens this semester, contact us immediately via [your course contact method]. We will work with the ETF to arrange an appointment outside of the standard exam window, with a [50%] penalty on your exam score.\nIf it happens again this semester, you will receive a 0 on the exam.\n\n\nIf you never made an appointment, reserve any open spot in the window as usual. If there are none left, the “No” cases above apply to you as well.\n\n\nVariations to consider:\n\nSize of the penalty: 50% is a strong incentive, but you might prefer something smaller (e.g., 10% or 25%), especially for a first miss.\nOne free miss: Let every student have one missed appointment per semester with no penalty and no explanation. This is generous and saves you from judging excuses, but you may have more makeups to arrange.\nNo makeups outside the window: Simply give a 0 if a student doesn’t take the exam in the window, except for serious events. This is the simplest to run, but the harshest.\nShifting the weight: Instead of arranging a makeup for an excused student, count their other exams (or the final exam) for more. This avoids extra scheduling, but the student misses the chance to show what they know on that material.\nDropping the lowest exam: A missed exam becomes the dropped one, with no special handling needed. However, some students may skip an exam on purpose.\nWhat counts as a serious event: You could keep a short, strict list as above, or leave more room for judgment. A specific list is easier to apply consistently, especially if several staff members answer requests.\n\n\n\n\n\n\n\nWarning\n\n\n\nAny policy that includes makeups outside the exam window depends on the ETF having room for them. Check with etf-support@umich.edu before you promise this to students.",
+    "crumbs": [
+      "Setting Your Course Policies"
+    ]
+  },
+  {
+    "objectID": "course-policies.html#questions",
+    "href": "course-policies.html#questions",
+    "title": "Setting Your Course Policies",
+    "section": "Questions and Problems During the Exam",
+    "text": "Questions and Problems During the Exam\nWith students taking the exam at many different times over several days, you and your staff can’t be on hand to answer questions. You should tell students what to do instead.\n\n\n\n\n\n\nNoteSample policy: Questions and problems during the exam\n\n\n\nIf you have a problem with the computer, the room, or anything else that affects your ability to take the exam, tell the ETF facilitator immediately, and work with them to resolve it before you log off. If you don’t tell a facilitator during the exam, we will not be able to address the problem afterward.\nIf you aren’t sure what a question means, our answer is always the same: Everything you need to answer the question is provided in the problem description. Read it again carefully and do your best to answer the question as you understand it.\nIf you still think a question has a mistake:\n\nUse the “Report an error in this question” option in the right sidebar in PrairieLearn. Keep it brief; a phrase or two is plenty. If we need more information, we’ll contact you after the exam.\nKeep going, and finish the exam as well as you can.\nIf you don’t hear from us and you believe you were graded unfairly, contact us after the exam via [your course contact method].\n\nWhy don’t we answer questions during the exam? Any answer would give one student information that others didn’t get. We do read every report, however. If there is a real problem, we’ll fix it fairly for everyone who took the exam.\n\n\nVariations to consider:\n\nLetting students explain their thinking: You could add an ungraded text box at the end of the exam where students describe how they interpreted a confusing question. You’d then need to read these when grading.\nDeadline for grading concerns: Consider a cutoff, such as one week after scores are released.\n\n\n\n\n\n\n\nTip\n\n\n\nThe best way to reduce questions during the exam is to catch problems beforehand. Try every question yourself, and ask a colleague or teaching assistant to take the whole exam.",
+    "crumbs": [
+      "Setting Your Course Policies"
+    ]
+  },
+  {
+    "objectID": "course-policies.html#class-time",
+    "href": "course-policies.html#class-time",
+    "title": "Setting Your Course Policies",
+    "section": "Making Time for the Exam",
+    "text": "Making Time for the Exam\nStudents take ETF exams outside of class, so you may want to give some of that time back.\n\n\n\n\n\n\nNoteSample policy: Class time\n\n\n\nTo give you time to take the exam, [one discussion section] is canceled per exam. Regular classes and assignments continue. If you schedule your exam at a time that causes you to miss class, the usual policy on missed classes will apply.\n\n\nVariations to consider:\n\nWhat to cancel: This could be a lecture, a lab, a discussion section, or a homework assignment. If you used to give exams during class, that class period is a natural choice.\nCanceling nothing: If so, tell students early in the semester that exams will take time outside of class, so they can plan for it.",
+    "crumbs": [
+      "Setting Your Course Policies"
+    ]
+  },
+  {
+    "objectID": "course-policies.html#allowed-resources",
+    "href": "course-policies.html#allowed-resources",
+    "title": "Setting Your Course Policies",
+    "section": "Allowed Resources",
+    "text": "Allowed Resources\n\n\n\n\n\n\nNoteSample policy: Allowed resources\n\n\n\nYou may bring only the items that the ETF allows (ETF policy). [A reference sheet will be provided to you electronically during the exam, and is posted on our course website so that you can study with it ahead of time. An on-screen calculator will also be available.]\n\n\nVariations to consider:\n\nNo reference sheet: If you don’t allow one, say so clearly.\nStudent-made reference sheets: Students can upload their own sheet ahead of time. See Allowing a Reference Sheet in an Exam for both options.\nDifferent rules for different exams: For example, I don’t provide a reference sheet for the first exam, but I do for later ones. If you do this, list the rule for each exam.",
+    "crumbs": [
+      "Setting Your Course Policies"
+    ]
+  },
+  {
+    "objectID": "course-policies.html#minimum",
+    "href": "course-policies.html#minimum",
+    "title": "Setting Your Course Policies",
+    "section": "Minimum Exam Average",
+    "text": "Minimum Exam Average\nThis isn’t specific to the ETF, but you may want to consider it if much of your other coursework is done outside a controlled environment, where it’s hard to know how much help a student had.\n\n\n\n\n\n\nNoteSample policy: Minimum exam average\n\n\n\nIf your exam average is below [50%], your course grade can be at most [C-], no matter how high your other scores are. It’s the average of all of your exams that matters, not any one exam.\n\n\nVariations to consider:\n\nA different threshold or maximum grade: Choose these based on how your students typically score on your exams.\nMore weight on exams: Making exams a larger part of the course grade has a similar (though weaker) effect, without a sudden cutoff.\nNo minimum: This is simpler, and less stressful for students who struggle with exams, but it may allow students to pass the course without demonstrating mastery of the material in a controlled environment.",
+    "crumbs": [
+      "Setting Your Course Policies"
+    ]
+  },
+  {
+    "objectID": "course-policies.html#tips-for-any-policy",
+    "href": "course-policies.html#tips-for-any-policy",
+    "title": "Setting Your Course Policies",
+    "section": "Tips for Any Policy",
+    "text": "Tips for Any Policy\n\nPut it all in one place. Have one page with all of your exam policies, and link to it from everywhere else.\nRemind students more than once. Send an announcement when signup opens and again just before the window starts. Emphasize booking early, bringing an MCard, and arriving on time.\nDecide how students should contact you. A form works well for larger classes, since every request arrives with the information you need.\nLeave yourself some room. Consider adding a sentence such as: “This information is subject to change. We will announce any changes to the class.”\nRe-check the ETF rules each semester. Search your policies for “ETF policy” and compare each one with the ETF documentation for students.\nCheck for required policies. Your department or college may have its own rules on exams, makeups, or grading.",
+    "crumbs": [
+      "Setting Your Course Policies"
+    ]
+  },
+  {
+    "objectID": "course-policies.html#next-steps",
+    "href": "course-policies.html#next-steps",
+    "title": "Setting Your Course Policies",
+    "section": "Next Steps",
+    "text": "Next Steps\nContinue on to Additional Resources for official documentation and student-facing tutorials you can share.\nIf you’d like to talk through what might work for your course, I’m happy to help. Reach out anytime at etf-advisor@umich.edu.",
+    "crumbs": [
+      "Setting Your Course Policies"
+    ]
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "First Steps",
@@ -224,7 +364,7 @@
     "href": "index.html#website-overview",
     "title": "First Steps",
     "section": "Website Overview",
-    "text": "Website Overview\nThe site is organized as follows:\n\nFirst Steps (this page) — Get acquianted with PrairieLearn and PrairieTest, and gain access.\nMaking Content via the Web Interface — Build questions and assessments by interacting with your PrairieLearn course through a web browser.\nAllowing a Reference Sheet in an Exam — Let students access reference/formula/“cheat” sheets during an assessment.\nMaking Content via the Repository Interface — Work with your course’s underlying files directly, including with AI assistance.\nTips for Working with AI — Give the AI your course materials, and stay in control of what it does.\nPreparing Your Students — Make sure nothing about PrairieLearn surprises your students on exam day.\nAdditional Resources — Official documentation and student-facing tutorials.\n\nI recommend working through these pages in order, using the navigation in the left sidebar or the navigation links at the bottom of each page.",
+    "text": "Website Overview\nThe site is organized as follows:\n\nFirst Steps (this page) — Get acquianted with PrairieLearn and PrairieTest, and gain access.\nMaking Content via the Web Interface — Build questions and assessments by interacting with your PrairieLearn course through a web browser.\nAllowing a Reference Sheet in an Exam — Let students access reference/formula/“cheat” sheets during an assessment.\nMaking Content via the Repository Interface — Work with your course’s underlying files directly, including with AI assistance.\nTips for Working with AI — Give the AI your course materials, and stay in control of what it does.\nPreparing Your Students — Make sure nothing about PrairieLearn surprises your students on exam day.\nSetting Your Course Policies — Adapt sample policies on scheduling, missed exams, and more for exams in the ETF.\nAdditional Resources — Official documentation and student-facing tutorials.\n\nI recommend working through these pages in order, using the navigation in the left sidebar or the navigation links at the bottom of each page.",
     "crumbs": [
       "First Steps"
     ]
@@ -334,7 +474,7 @@
     "href": "student-prep.html#next-steps",
     "title": "Preparing Your Students",
     "section": "Next Steps",
-    "text": "Next Steps\nIf you have questions or run into trouble, I’m happy to help. Reach out anytime at etf-advisor@umich.edu.",
+    "text": "Next Steps\nIf you’re giving exams in the ETF, continue on to Setting Your Course Policies for sample policies to share with your students.\nIf you have questions or run into trouble, I’m happy to help. Reach out anytime at etf-advisor@umich.edu.",
     "crumbs": [
       "Preparing Your Students"
     ]
