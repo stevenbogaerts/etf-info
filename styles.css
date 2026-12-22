@@ -25,3 +25,39 @@ h3 {
   padding: 2px 6px;
 }
 
+/* "Copy" button on sample policy boxes (see _copy-policy.html) */
+.callout.sample-policy {
+  position: relative;
+}
+
+.copy-policy {
+  position: absolute;
+  top: 2px;
+  right: 4px;
+  padding: 1px 10px;
+  font-size: 0.8rem;
+  color: #00274C; /* UM primary blue */
+  background-color: white;
+  border: 1px solid #00274C;
+  border-radius: 4px;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+
+.copy-policy:hover {
+  color: white;
+  background-color: #00274C;
+}
+
+.sample-policy:hover .copy-policy,
+.copy-policy:focus-visible,
+.copy-policy.show {
+  opacity: 1;
+}
+
+/* Touch screens can't hover, so always show the button */
+@media (hover: none) {
+  .copy-policy {
+    opacity: 1;
+  }
+}

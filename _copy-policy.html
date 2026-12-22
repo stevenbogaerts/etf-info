@@ -1,0 +1,76 @@
+<!-- Adds a "Copy" button to each .sample-policy callout. Copies formatted text
+     (for Canvas, Word, etc.) plus a plain-text version. -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  // Formatted version: just the content, without this site's classes and styles
+  function toHtml(body) {
+    const copy = body.cloneNode(true);
+    copy.querySelectorAll("*").forEach((el) => {
+      const href = el.tagName === "A" ? el.href : null; // full URL, not relative
+      [...el.attributes].forEach((attr) => el.removeAttribute(attr.name));
+      if (href) el.setAttribute("href", href);
+    });
+    return copy.innerHTML.trim();
+  }
+
+  // Plain version: paragraphs separated by blank lines, with list markers
+  function toText(node, indent = "") {
+    const blocks = [];
+    let inline = "";
+    const flush = () => {
+      const text = inline.replace(/\s+/g, " ").trim();
+      if (text) blocks.push(text);
+      inline = "";
+    };
+    node.childNodes.forEach((child) => {
+      if (child.nodeName === "UL" || child.nodeName === "OL") {
+        flush();
+        blocks.push([...child.children].map((li, i) => {
+          const marker = child.nodeName === "OL" ? `${i + 1}. ` : "- ";
+          return indent + marker + toText(li, indent + "    ").replace(/\n\n/g, "\n");
+        }).join("\n"));
+      } else if (child.nodeName === "P" || child.nodeName === "DIV") {
+        flush();
+        const text = toText(child, indent);
+        if (text) blocks.push(text);
+      } else {
+        inline += child.textContent;
+      }
+    });
+    flush();
+    return blocks.join("\n\n");
+  }
+
+  document.querySelectorAll(".callout.sample-policy").forEach((box) => {
+    const body = box.querySelector(".callout-body");
+    const title = box.querySelector(".callout-title-container").textContent.trim();
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "copy-policy";
+    button.textContent = "Copy";
+    button.title = `Copy ${title}`;
+
+    let timer;
+    button.addEventListener("click", async () => {
+      let message = "Copied!";
+      try {
+        await navigator.clipboard.write([new ClipboardItem({
+          "text/html": new Blob([toHtml(body)], { type: "text/html" }),
+          "text/plain": new Blob([toText(body)], { type: "text/plain" }),
+        })]);
+      } catch (err) {
+        console.error(err);
+        message = "Couldn't copy";
+      }
+      button.textContent = message;
+      button.classList.add("show");
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        button.textContent = "Copy";
+        button.classList.remove("show");
+      }, 2000);
+    });
+    box.appendChild(button);
+  });
+});
+</script>

@@ -1,5 +1,6 @@
 ---
 title: "Setting Your Course Policies"
+include-after-body: _copy-policy.html
 ---
 
 Giving an exam in the ETF raises some policy questions that don't come up when everyone takes a paper exam in the same room at the same time. What happens if a student misses their appointment? What if they think a question has a mistake? It's much easier to decide these things, and tell students in writing, *before* the first exam.
@@ -12,23 +13,23 @@ This page is about exams given in the ETF. If you're using PrairieLearn only for
 
 ## How to Use This Page
 
-- Each **Sample policy** box is written to your students. Copy the ones you like to your syllabus, Canvas site, or course website.
+- Each **Sample policy** box is written to your students. To copy one, move your mouse over the box and click the "Copy" button in its top-right corner. Then paste it into your syllabus, Canvas site, or course website.
 - Replace anything in **[bold brackets]** with your own details.
 - Below each box, **Variations to consider** lists other ways to handle the same issue.
 
 ::: {.callout-important}
-Anything marked ***(ETF policy)*** is a rule set by the ETF, not by you or me. These rules can change, and the copies on this page may be out of date. **Before you use a sample policy, verify each of these items on the ETF website**, and check again each semester:
+Anything marked ***(ETF policy)*** is a rule set by the ETF, not by you or me. I've made every effort to keep these up to date, but to be certain, check the ETF website before you use them in your own course. If you find any discrepancies, please let me know at [etf-advisor@umich.edu](mailto:etf-advisor@umich.edu). Some ETF links are below:
 
 - [ETF documentation for students](https://etf.engin.umich.edu/students/)
 - [ETF reservations page](https://etf.engin.umich.edu/students/reservations/)
 - [ETF accommodations page](https://etf.engin.umich.edu/computer-based-testing/students/ssd/)
 
-I suggest keeping the ***(ETF policy)*** labels in your own version, so that students know where each rule comes from and you can quickly find what to re-check. If something is unclear, contact [etf-support@umich.edu](mailto:etf-support@umich.edu).
+If an ETF policy is unclear, please contact [etf-support@umich.edu](mailto:etf-support@umich.edu).
 :::
 
 ## Decisions to Make
 
-If you only have a few minutes, these are the main decisions to make:
+These are the main decisions to make:
 
 | Decision | What the sample policy does |
 |:---|:---|
@@ -43,8 +44,8 @@ If you only have a few minutes, these are the main decisions to make:
 
 ## General Exam Information {#window}
 
-::: {.callout-note icon=false title="Sample policy: General information"}
-All exams this semester will be taken at the [Engineering Testing Facility](https://etf.engin.umich.edu/) (ETF). Instead of everyone taking the exam at the same time, each exam will be offered over a **[five-day]** window. You will sign up ahead of time for a specific **[1-hour]** appointment, which gives you **[50 minutes]** of actual test-taking time.
+::: {.callout-note .sample-policy icon=false title="Sample policy: General information"}
+All exams this semester will be taken at the [Engineering Testing Facility](https://etf.engin.umich.edu/) (ETF). Instead of everyone taking the exam at the same time, each exam will be offered over a **[five-day]** window. You will sign up ahead of time for a specific 1-hour appointment, which gives you 50 minutes of actual test-taking time.
 
 Please read all of the [ETF documentation for students](https://etf.engin.umich.edu/students/) before each exam. You are responsible for knowing the current rules, including what items are and are not allowed and the bathroom policy. If anything on this page differs from the ETF website, the ETF website is correct. The policies of the ETF are the policies of this course, and academic integrity infractions related to the ETF are infractions in this course.
 :::
@@ -52,28 +53,27 @@ Please read all of the [ETF documentation for students](https://etf.engin.umich.
 **Variations to consider:**
 
 - **Length of the exam window**: A longer window gives students more flexibility and more room to recover from a missed appointment. A shorter window leaves less time for exam content to leak out, and lets you release results sooner. The dates and number of seats available also depend on the ETF, so work this out with them early.
-- **A "safety net" day**: I use a five-day window but tell students to plan as if it were four. The last day is for those who missed an earlier appointment.
-- **Length of the exam**: The sample assumes a 1-hour appointment. If yours is longer, check whether other ETF rules (such as bathroom breaks) change too.
+- **A "safety net" day**: I use a five-day window but tell students to plan as if it were four. The last day is supposed to be for those who missed an earlier appointment, though some students ignore this advice at their own risk.
 
 ## Accommodations
 
-::: {.callout-note icon=false title="Sample policy: Accommodations"}
-The ETF supports most common accommodations approved by Student Accessibility and Accommodation Services (SAAS) ***(ETF policy)***. See the [accommodations section of the ETF website](https://etf.engin.umich.edu/computer-based-testing/students/ssd/) for details.
+::: {.callout-note .sample-policy icon=false title="Sample policy: Accommodations"}
+The ETF supports most common accommodations approved by Student Accessibility and Accommodation Services (SAAS). See the [accommodations section of the ETF website](https://etf.engin.umich.edu/computer-based-testing/students/ssd/) for details.
 
 At least two weeks before each exam, check on the [PrairieTest site](https://us.prairietest.com) that any accommodations you expect are in place. If you have any concerns, contact the ETF at [etf-support@umich.edu](mailto:etf-support@umich.edu). You are also welcome to contact us at **[your course contact method]**.
 :::
 
 **Variations to consider:**
 
-- **Who students contact first**: The sample sends students to the ETF first, since the ETF has a record of accommodations approved by SAAS ***(ETF policy)***. In a small course, you might prefer that students come to you first.
-- **Accommodations the ETF can't support**: Decide how you'll handle these, and ask students to raise them early.
+- **Who students contact first**: The sample sends students to the ETF first, since the ETF has a record of accommodations approved by SAAS ***(ETF policy)***.
+- **Accommodations the ETF can't support**: Decide how you'll handle these, and ask students to raise them early. In practice I have not yet encountered any accommodations that the ETF can't support.
 
 ## Scheduling an Appointment {#conflicts}
 
-::: {.callout-note icon=false title="Sample policy: Scheduling"}
+::: {.callout-note .sample-policy icon=false title="Sample policy: Scheduling"}
 Signup for each exam opens about **[two weeks]** before the exam window begins. See **[your course schedule]** for the exact dates. You must reserve your appointment on PrairieTest at least 30 minutes before it starts ***(ETF policy)***.
 
-Since each exam is offered over a range of dates, we expect that nearly every student will be able to find a time that works. If you know that you cannot take the exam at any time in the window, you must request an alternative by **[the day signup opens]** via **[your course contact method]**. The earlier the request, the better. Approval is not guaranteed, and we will need documentation of your need to consider your request.
+Since each exam is offered over a range of dates, we expect that nearly every student will be able to find a time that works. If you know that you cannot take the exam at any time in the window, you must request an alternative by **[the day signup opens]** via **[your course contact method]**. The earlier the request, the better. **[Approval is not guaranteed, and we will need documentation of your need to consider your request.]**
 
 **Schedule your appointment early in the window.** If you miss an early appointment, you can probably find another. If you miss a late one, there may be no open spots left. Please treat the last day as a backup only.
 
@@ -82,12 +82,13 @@ Since each exam is offered over a range of dates, we expect that nearly every st
 
 **Variations to consider:**
 
+- **When signup opens**: The ETF seems to prefer that signup opens about two weeks before the exam window begins. If you have other needs, please work with them directly.
 - **Deadline for reporting conflicts**: You could instead set a deadline early in the semester for conflicts students already know about, such as religious observances, athletics, or conference travel.
-- **Documentation**: You might require it, request it only in some cases, or simply take students at their word. Consider how much time you want to spend reviewing it.
+- **Documentation**: You might require it, request it only in some cases, or simply take students at their word.
 
 ## Arriving for the Exam
 
-::: {.callout-note icon=false title="Sample policy: Exam day"}
+::: {.callout-note .sample-policy icon=false title="Sample policy: Exam day"}
 - **Bring your MCard.** Without your physical MCard, the ETF will not allow you to take the exam ***(ETF policy)***, and it will count as a missed appointment.
 - **Arrive on time.** If you are up to 10 minutes late, you may still take the exam, but your ending time will not change ***(ETF policy)***. If you are more than 10 minutes late, the ETF will not allow you to take the exam ***(ETF policy)***, and it will count as a missed appointment.
 :::
@@ -98,7 +99,7 @@ These are mostly ETF rules, so there isn't much to vary. What you *can* decide i
 
 This is probably the most important policy to decide ahead of time. In a large class, you should expect that some students will oversleep, forget, or arrive too late.
 
-::: {.callout-note icon=false title="Sample policy: Missed appointments"}
+::: {.callout-note .sample-policy icon=false title="Sample policy: Missed appointments"}
 If you miss your exam appointment, act quickly:
 
 **First, get your old reservation deleted.** PrairieTest will not let you delete a missed reservation yourself ***(ETF policy)***. If there are still open spots in the exam window, go to the ETF in person with your physical MCard and ask a facilitator to delete it ***(ETF policy)***. You don't need to give a reason. The ETF doors are open only from 10 minutes before to 10 minutes after each hour ***(ETF policy)***, so plan your visit for one of those times.
@@ -131,7 +132,7 @@ Any policy that includes makeups outside the exam window depends on the ETF havi
 
 With students taking the exam at many different times over several days, you and your staff can't be on hand to answer questions. You should tell students what to do instead.
 
-::: {.callout-note icon=false title="Sample policy: Questions and problems during the exam"}
+::: {.callout-note .sample-policy icon=false title="Sample policy: Questions and problems during the exam"}
 **If you have a problem with the computer, the room, or anything else that affects your ability to take the exam**, tell the ETF facilitator immediately, and work with them to resolve it before you log off. If you don't tell a facilitator during the exam, we will not be able to address the problem afterward.
 
 **If you aren't sure what a question means**, our answer is always the same: *Everything you need to answer the question is provided in the problem description. Read it again carefully and do your best to answer the question as you understand it.*
@@ -147,7 +148,6 @@ With students taking the exam at many different times over several days, you and
 
 **Variations to consider:**
 
-- **Fixing a mistake mid-window**: Suppose you find an error on the first day. You could fix it right away for later students, or leave the exam alone and adjust everyone's scores at the end. Either way, decide how you'll treat students who already saw the flawed version (e.g., give everyone full credit on that question).
 - **Letting students explain their thinking**: You could add an ungraded text box at the end of the exam where students describe how they interpreted a confusing question. You'd then need to read these when grading.
 - **Deadline for grading concerns**: Consider a cutoff, such as one week after scores are released.
 
@@ -155,27 +155,11 @@ With students taking the exam at many different times over several days, you and
 The best way to reduce questions during the exam is to catch problems beforehand. Try every question yourself, and ask a colleague or teaching assistant to take the whole exam.
 :::
 
-## Keeping the Exam Confidential {#confidentiality}
-
-Some students will finish the exam days before others start it. This makes it worth stating a rule that may go without saying for a traditional exam. (This one isn't from my EECS 183 page; it's a suggested starting point.)
-
-::: {.callout-note icon=false title="Sample policy: Confidentiality"}
-Students will take each exam at different times. Until the exam window has closed for everyone, do not discuss or share any part of the exam with anyone other than the course staff. This includes the topics covered, the types of questions, and how difficult it was. It applies to conversations, group chats, social media, and any other form of communication. Asking another student for this information is also not allowed. Violations will be treated as academic integrity infractions.
-:::
-
-**Variations to consider:**
-
-- **After the window closes**: Decide whether students may discuss the exam then. If you plan to reuse questions in future semesters, you may want to prohibit sharing them permanently.
-- **When students see their results**: You could show scores right after the exam, or wait until the window closes. Showing the questions and answers early makes leaks much easier. Make sure your policy matches your [PrairieLearn settings](web-interface.qmd#can-see).
-- **Reviewing the exam**: If you don't release the questions, tell students whether they can review their exam some other way, such as in office hours.
-
-A policy only goes so far, of course. Randomized questions and a large question pool also help, since students then see different exams.
-
 ## Making Time for the Exam {#class-time}
 
 Students take ETF exams outside of class, so you may want to give some of that time back.
 
-::: {.callout-note icon=false title="Sample policy: Class time"}
+::: {.callout-note .sample-policy icon=false title="Sample policy: Class time"}
 To give you time to take the exam, **[one discussion section]** is canceled per exam. Regular classes and assignments continue. If you schedule your exam at a time that causes you to miss class, the usual policy on missed classes will apply.
 :::
 
@@ -183,11 +167,10 @@ To give you time to take the exam, **[one discussion section]** is canceled per 
 
 - **What to cancel**: This could be a lecture, a lab, a discussion section, or a homework assignment. If you used to give exams during class, that class period is a natural choice.
 - **Canceling nothing**: If so, tell students early in the semester that exams will take time outside of class, so they can plan for it.
-- **Excusing absences**: You could excuse a student who misses class for an exam appointment, though this may encourage them to skip.
 
 ## Allowed Resources
 
-::: {.callout-note icon=false title="Sample policy: Allowed resources"}
+::: {.callout-note .sample-policy icon=false title="Sample policy: Allowed resources"}
 You may bring only the items that the ETF allows ***(ETF policy)***. **[A reference sheet will be provided to you electronically during the exam, and is posted on our course website so that you can study with it ahead of time. An on-screen calculator will also be available.]**
 :::
 
@@ -201,15 +184,15 @@ You may bring only the items that the ETF allows ***(ETF policy)***. **[A refere
 
 This isn't specific to the ETF, but you may want to consider it if much of your other coursework is done outside a controlled environment, where it's hard to know how much help a student had.
 
-::: {.callout-note icon=false title="Sample policy: Minimum exam average"}
+::: {.callout-note .sample-policy icon=false title="Sample policy: Minimum exam average"}
 If your exam average is below **[50%]**, your course grade can be at most **[C-]**, no matter how high your other scores are. It's the average of all of your exams that matters, not any one exam.
 :::
 
 **Variations to consider:**
 
 - **A different threshold or maximum grade**: Choose these based on how your students typically score on your exams.
-- **More weight on exams**: Making exams a larger part of the course grade has a similar effect, without a sudden cutoff.
-- **No minimum**: This is simpler, and less stressful for students who struggle with exams.
+- **More weight on exams**: Making exams a larger part of the course grade has a similar (though weaker) effect, without a sudden cutoff.
+- **No minimum**: This is simpler, and less stressful for students who struggle with exams, but it may allow students to pass the course without demonstrating mastery of the material in a controlled environment.
 
 ## Tips for Any Policy
 
